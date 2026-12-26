@@ -115,3 +115,7 @@ details .story-link{display:grid;grid-template-columns:auto 1fr auto;align-items
 .story-link span{font:600 18px/1.26 Georgia,serif;text-wrap:pretty}
 .story-link:hover span,.story-link:focus-visible span{text-decoration:underline}
 article p{text-wrap:pretty}
+.contents{list-style:none;padding:0;margin:0}
+/* The first edition used an aside and fetched this file without a version. */
+main>aside a{display:block;padding:12px 0;border-top:1px solid var(--rule);font:500 16px/1.45 var(--sans);text-decoration:none}
+main>aside b{margin-right:12px}
