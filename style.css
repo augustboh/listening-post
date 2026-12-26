@@ -1,0 +1,20 @@
+:root{--ink:#172e29;--green:#006554;--rule:#c7cec4;--accent:#ac4c29;background:#faf9f3;color:var(--ink);font:16px Georgia,serif}
+*{box-sizing:border-box}body{margin:auto;max-width:1180px;padding:0 5vw}a{color:inherit;text-underline-offset:4px}a:hover{color:var(--accent)}
+nav,footer,.meta,.label,aside,h3,.cite{font:600 13px/1.5 system-ui,sans-serif}
+nav,footer,.meta{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+nav{padding:24px 0;border-bottom:3px double var(--ink)}nav a,.cite a,aside a{text-decoration:none}
+.brand{font:bold clamp(20px,3vw,32px) Georgia;letter-spacing:-.05em;display:flex;align-items:center;gap:10px;margin-right:auto}
+.wave{display:flex;align-items:center;gap:3px;color:var(--green)}i{width:3px;height:12px;background:currentColor;border-radius:4px}i:nth-child(even){height:23px}i:nth-child(3){height:34px}
+.rss{color:white;background:var(--green);padding:8px 14px;border-radius:30px}.rss:hover{color:white;background:var(--ink)}
+header{padding:38px 0 34px;border-bottom:1px solid var(--ink)}
+.meta,.label,h3{font-size:11px;text-transform:uppercase;letter-spacing:.13em;color:var(--green)}
+.label{color:var(--accent)}h1,h2,p{margin:0}h1{font-size:clamp(42px,6.2vw,80px);letter-spacing:-.052em;line-height:1.04;font-weight:500;max-width:960px;margin:24px 0 18px;text-wrap:balance}
+header p{font-size:clamp(20px,2.1vw,26px);line-height:1.38;color:#45574f;max-width:830px}
+main{display:grid;grid-template-columns:1fr minmax(0,690px);gap:7%}aside{align-self:start;position:sticky;top:15px;padding-top:28px}
+aside a{display:block;border-top:1px solid var(--rule);padding:13px 0}aside b{color:var(--accent);margin-right:8px}
+section{padding:42px 0;border-bottom:1px solid var(--rule)}h2{font-size:clamp(30px,3.8vw,42px);line-height:1.1;letter-spacing:-.035em;margin:10px 0 22px}
+article p{font-size:clamp(19px,1.8vw,21px);line-height:1.65;margin-bottom:1em;color:#202b27}
+.cite{display:flex;gap:8px;flex-wrap:wrap}.cite a{background:#e5eee6;color:var(--green);border-radius:4px;padding:6px 10px}
+li{padding:12px 0;line-height:1.45}li:target{background:#f8eaca}footer{padding:30px 0 45px;color:#51655c}
+@media(max-width:800px){main{display:block}aside{position:static}aside a{display:inline-block;padding:6px 10px 6px 0;border:none}nav{gap:12px}.brand{width:100%}header{padding:25px 0}.meta{gap:5px}section{padding:30px 0}}
+@media print{aside,nav,footer{display:none}main{display:block}}
