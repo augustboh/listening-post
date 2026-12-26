@@ -109,3 +109,9 @@ a,summary,button,input,select{touch-action:manipulation}
   .brand{font-size:20px}
   nav div{font-size:13px}
 }
+details .story-link{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:12px;border-top:1px solid var(--rule)}
+.story-link b{margin:0;font-variant-numeric:tabular-nums}
+.story-link small{white-space:nowrap;color:#545651;font-size:13px}
+.story-link span{font:600 18px/1.26 Georgia,serif;text-wrap:pretty}
+.story-link:hover span,.story-link:focus-visible span{text-decoration:underline}
+article p{text-wrap:pretty}
